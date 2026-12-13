@@ -1,0 +1,5 @@
+﻿cluster_kmeans,count,pct_total,pct_jobs_ps,pct_ngo,mean_degree_num,top_degree,mean_exp_years,mean_title_words,mean_desc_chars,pct_english_title,pct_arabic_title,top_city,top_contract
+0,96,19.0,0.0,0.0,0.58,Other / Unspecified,1.59,6.0,1010.6,9.4,99.0,Ramallah & Al-Bireh,Full Time
+1,188,37.2,46.8,11.2,2.78,Bachelor,2.16,4.7,234.0,14.4,100.0,Ramallah & Al-Bireh,Not Specified
+2,116,22.9,99.1,35.3,2.97,Bachelor,2.32,3.9,408.7,100.0,0.0,Ramallah & Al-Bireh,Not Specified
+3,106,20.9,0.0,0.0,0.52,Other / Unspecified,1.17,6.4,170.8,7.5,100.0,Hebron,Full Time

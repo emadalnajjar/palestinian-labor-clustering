@@ -1,0 +1,507 @@
+﻿job_id,source,title_clean,category_clean,city_standardized,sector_clean,contract_type_clean,degree_standardized,degree_level_num,experience_min_years,experience_years_imputed,experience_is_missing,title_word_count,desc_char_length,has_english_in_title,has_arabic_in_title
+66594,jobs.ps,سكرتيرة,Public Relations,Bethlehem,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,1,285,0,1
+66713,jobs.ps,مهندس إنتاج صناعي - Production Engineer,Engineering,Jerusalem,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,6,285,1,1
+66732,jobs.ps,موظفة ضبط الوثائق | Document Controller,Public Relations,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,2.0,2.0,0,6,285,1,1
+66734,jobs.ps,مهندس مدني | Civil Engineer,Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,5,285,1,1
+68693,jobs.ps,Teacher of IGCSE Mathematics,Education & Training,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,4,285,1,0
+68986,jobs.ps,Sales & Procurement Representative – Building Materials,Sales & Marketing,Nablus,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,7,285,1,0
+69013,jobs.ps,مدير معرض,Sales & Marketing,Salfit,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+69088,jobs.ps,Project Coordinator,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,1,0
+69233,jobs.ps,Sales & Procurement Civil Engineer,Sales & Marketing,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,5,285,1,0
+69234,jobs.ps,Sales & Procurement Civil Engineer – Remote,Sales & Marketing,Remote Jobs,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,7,285,1,0
+69285,jobs.ps,فني مصاعد,Cleaning & Maintenance,Ramallah & Al-Bireh,Private Sector,Not Specified,High School,1,5.0,5.0,0,2,285,0,1
+69289,jobs.ps,مهندس مصاعد,Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,2,285,0,1
+69355,jobs.ps,محاسب,"Finance, Accounting & Economics",Nablus,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,1,285,0,1
+69367,jobs.ps,مهندس سلامة عامة (Safety Engineer),Engineering,Nablus,Private Sector,Not Specified,Bachelor,3,4.0,4.0,0,5,285,1,1
+69372,jobs.ps,محاسب,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,1,285,0,1
+69491,jobs.ps,مهندس صيانة أجهزة طاقة شمسية و الوحات الكترونية,Engineering,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,8,285,0,1
+69538,jobs.ps,Marketing Communications Senior Manager,Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,4,285,1,0
+69540,jobs.ps,ERP & Enterprise Platforms Sr. Engineer,Engineering,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,4.0,4.0,0,6,285,1,0
+69623,jobs.ps,Executive Assistant to the CEO,Sales & Marketing,Nablus,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,5,285,1,0
+69659,jobs.ps,Conversion Agent (مندوب مبيعات هاتفية),Sales & Marketing,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,5,285,1,1
+69725,jobs.ps,باحثين وباحثات ميدانيين,Science & Research,Gaza,Private Sector,Not Specified,Diploma,2,1.0,1.0,0,3,285,0,1
+69778,jobs.ps,Teachers,Education & Training,Jerusalem,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,1,285,1,0
+69797,jobs.ps,موظف مبيعات ونقطة بيع,Sales & Marketing,Jerusalem,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,4,285,0,1
+69799,jobs.ps,ممثل مبيعات المتاجر,Sales & Marketing,Bethlehem,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,3,285,0,1
+69810,jobs.ps,Security Assistant,Business & Administration,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+69849,jobs.ps,Clinical Psychologsists,Social Science & Community Studies,Nablus,NGO / Non-Profit,Not Specified,Master,4,2.0,2.0,0,2,285,1,0
+69855,jobs.ps,مراسل مكتبي (موظف خدمات مكتبية وضيافة.),Cleaning & Maintenance,Nablus,NGO / Non-Profit,Not Specified,High School,1,1.0,1.0,0,6,285,0,1
+69871,jobs.ps,فني أتمتة صناعية | Industrial Automation Technician,Engineering,Hebron,Private Sector,Not Specified,Diploma,2,0.0,0.0,0,7,285,1,1
+69873,jobs.ps,مندوب مبيعات (ميداني ومكتبي),Sales & Marketing,Hebron,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,4,285,0,1
+69888,jobs.ps,مهندس مشاريع – الأنظمة الميكانيكية والكهربائية,Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,7.0,7.0,0,6,285,0,1
+70013,jobs.ps,"Right Hand to Founders, Investors & Leaders",Sales & Marketing,Remote Jobs,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,7,285,1,0
+70025,jobs.ps,موظف/ة مبيعات ميدانية,Sales & Marketing,Nablus,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,3,285,0,1
+70026,jobs.ps,Programme Assistant,Business & Administration,Gaza,NGO / Non-Profit,Not Specified,High School,1,-1.0,1.0,1,2,285,1,0
+70037,jobs.ps,مدير/ة مبيعات وتجربة العملاء,Sales & Marketing,Bethlehem,NGO / Non-Profit,Not Specified,Bachelor,3,4.0,4.0,0,4,285,0,1
+70038,jobs.ps,وكيل/ة تجربة العملاء وتوليد العملاء المحتملين,Sales & Marketing,Bethlehem,NGO / Non-Profit,Not Specified,Diploma,2,1.0,1.0,0,6,285,0,1
+70046,jobs.ps,موظف/ة مبيعات,Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+70047,jobs.ps,Resource Mobilization & Communication Senior Officer,Public Relations,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,4.0,4.0,0,6,285,1,0
+70051,jobs.ps,قارئ عدادات,Customer Service & Support,Ramallah & Al-Bireh,Private Sector,Not Specified,Diploma,2,0.0,0.0,0,2,285,0,1
+70052,jobs.ps,Protection Program Officer,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,3,285,1,0
+70055,jobs.ps,Executive & Personal Assistant to the CEO,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,7,285,1,0
+70079,jobs.ps,Junior Consultant,Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,1,0
+70080,jobs.ps,Freelance Consultant,Social Science & Community Studies,Remote Jobs,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70086,jobs.ps,Accounting Supervisor,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,6.0,6.0,0,2,285,1,0
+70093,jobs.ps,مندوب مبيعات جملة - Wholesale Sales Representative,Sales & Marketing,West Bank,Private Sector,Not Specified,Diploma,2,2.0,2.0,0,7,285,1,1
+70106,jobs.ps,طبيبة نسائية / اخصائية,Medical & Public Health,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,4,285,0,1
+70108,jobs.ps,عضو هيئة تدريس في هندسة البرمجيات,Education & Training,Hebron,Private Sector,Not Specified,Master,4,1.0,1.0,0,6,285,0,1
+70110,jobs.ps,Procurement Assistant,Procurement & Purchasing,Jerusalem,Private Sector,Not Specified,Bachelor,3,7.0,7.0,0,2,285,1,0
+70116,jobs.ps,مهندس مبيعات,Sales & Marketing,Nablus,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,0,1
+70118,jobs.ps,مندوب مبيعات,Sales & Marketing,West Bank,NGO / Non-Profit,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+70119,jobs.ps,مهندس ضبط التكاليف (Cost Control Engineer),Engineering,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,0.0,0.0,0,6,285,1,1
+70120,jobs.ps,مهندس مشتريات المواد ( Material Procurement Engineer,Engineering,Nablus,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,7,285,1,1
+70123,jobs.ps,أخصائي/ة أطراف صناعية علوية – التصميم الرقمي,Medical & Public Health,Bethlehem,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,7,285,0,1
+70125,jobs.ps,Cybersecurity Engineer,I.T. & Software Engineering,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,2,285,1,0
+70131,jobs.ps,محاسب فرع - Branch Accountant,"Finance, Accounting & Economics",Jerusalem,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,5,285,1,1
+70132,jobs.ps,"Quantity Surveyor, Solid Waste Management",Engineering,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,5,285,1,0
+70140,jobs.ps,Communications Officer,Public Relations,Jerusalem,Private Sector,Not Specified,Master,4,1.0,1.0,0,2,285,1,0
+70149,jobs.ps,Independent Evaluator – Mid-term Evaluation (EU Project),Science & Research,Ramallah & Al-Bireh,Private Sector,Not Specified,Master,4,-1.0,1.0,1,7,285,1,0
+70151,jobs.ps,HLP Researcher – Displacement Impacts in the West Bank,Social Science & Community Studies,Hebron,Private Sector,Not Specified,Master,4,-1.0,1.0,1,9,285,1,0
+70152,jobs.ps,Individual Safety & Security Consultant,Security & Safety,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,5,285,1,0
+70158,jobs.ps,منسق التخطيط وسلاسل الإمدادات,Medical & Public Health,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,4,285,0,1
+70161,jobs.ps,Junior Accountant,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,2,285,1,0
+70166,jobs.ps,Sales Engineer,Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70171,jobs.ps,Admin and Finance Officer,"Finance, Accounting & Economics",Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,4.0,4.0,0,4,285,1,0
+70173,jobs.ps,MEAL Officer,Engineering,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70185,jobs.ps,موظف خدمات زبائن,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,3,285,0,1
+70186,jobs.ps,موظف ضبط جودة,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,3,285,0,1
+70187,jobs.ps,Gaza Area Manager,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Master,4,8.0,8.0,0,3,285,1,0
+70192,jobs.ps,مهندس زراعي (Agriculture Support Technician),Agriculture & Environment,Ramallah & Al-Bireh,Private Sector,Not Specified,Diploma,2,1.0,1.0,0,5,285,1,1
+70198,jobs.ps,مروج مبيعات,Sales & Marketing,Hebron,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,0,1
+70200,jobs.ps,Fundraising Officer,Grants & Funding,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,1,0
+70201,jobs.ps,Sales & Customer Success Representative,Sales & Marketing,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,5,285,1,0
+70202,jobs.ps,MEAL Officer,Medical & Public Health,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70204,jobs.ps,Assistant HR Manager,Human Resources,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,3,285,1,0
+70205,jobs.ps,مدير تنفيذي,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,15.0,15.0,0,2,285,0,1
+70211,jobs.ps,Supply Supervisor,Operations & Supply Chain,Jerusalem,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70212,jobs.ps,Supply Supervisor,Operations & Supply Chain,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70214,jobs.ps,HESPAL Project Coordinator,Education & Training,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,3.0,3.0,0,3,285,1,0
+70215,jobs.ps,Supervision Environmental Engineer,Engineering,Gaza,Private Sector,Not Specified,Bachelor,3,7.0,7.0,0,3,285,1,0
+70216,jobs.ps,"Finance and Logistics Associate, Solid Waste Management",Procurement & Purchasing,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,7,285,1,0
+70219,jobs.ps,مسؤول العمليات وتطوير الأداء,Sales & Marketing,Gaza,Private Sector,Not Specified,Bachelor,3,7.0,7.0,0,4,285,0,1
+70222,jobs.ps,Seasonal & Emergency Program Manager,Social Science & Community Studies,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,5,285,1,0
+70224,jobs.ps,مندوب مبيعات Sales Representative,Sales & Marketing,Hebron,NGO / Non-Profit,Not Specified,Bachelor,3,5.0,5.0,0,4,285,1,1
+70225,jobs.ps,Health Officer,Medical & Public Health,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70226,jobs.ps,SHR Officer,Medical & Public Health,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70228,jobs.ps,مسؤول الاستثمار,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+70232,jobs.ps,Head of Financial Planning & Analysis,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,7.0,7.0,0,6,285,1,0
+70233,jobs.ps,Quality Controller,Manufacturing & Production,Tulkarm,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,1,0
+70236,jobs.ps,Core IP Network Engineer,I.T. & Software Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,4,285,1,0
+70238,jobs.ps,Media Relations Specialist,Public Relations,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,3,285,1,0
+70240,jobs.ps,أمين مستودع (Storekeeper),Business & Administration,Nablus,Private Sector,Not Specified,High School,1,3.0,3.0,0,3,285,1,1
+70241,jobs.ps,موظف/ة مشتريات ولوجستيات وسلاسل التوريد والإمداد,Business & Administration,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,0.0,0.0,0,6,285,0,1
+70242,jobs.ps,Community Para Case Worker – Daily Contract,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,7,285,1,0
+70245,jobs.ps,Pharmacy Technician Cover,Medical & Public Health,Hebron,Private Sector,Not Specified,Bachelor,3,-1.0,1.0,1,3,285,1,0
+70246,jobs.ps,Senior Accountant – Accounts Payable,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,5,285,1,0
+70247,jobs.ps,Head of Base - Gaza,Business & Administration,Gaza,Private Sector,Not Specified,Master,4,3.0,3.0,0,5,285,1,0
+70256,jobs.ps,Gender Specialist,Social Science & Community Studies,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,1,0
+70258,jobs.ps,Area Coordinator,Social Science & Community Studies,Ramallah & Al-Bireh,Private Sector,Not Specified,Master,4,15.0,15.0,0,2,285,1,0
+70260,jobs.ps,Teachers,Languages and Translation,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,2.0,2.0,0,1,285,1,0
+70262,jobs.ps,MEAL Manager,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70264,jobs.ps,Associate Lawyer,Legal,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,1,0
+70265,jobs.ps,Logistics Assistant- SC5,Operations & Supply Chain,Jerusalem,NGO / Non-Profit,Not Specified,High School,1,5.0,5.0,0,3,285,1,0
+70266,jobs.ps,سائق خدمات لوجستية,Operations & Supply Chain,Jenin,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,3,285,0,1
+70267,jobs.ps,محاسب / ة,"Finance, Accounting & Economics",Nablus,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,3,285,0,1
+70268,jobs.ps,مختص تسويق رقمي,Graphic & Motion Design,Hebron,NGO / Non-Profit,Not Specified,Bachelor,3,3.0,3.0,0,3,285,0,1
+70269,jobs.ps,مسؤول مشتريات/ مبيعات,Sales & Marketing,Hebron,Private Sector,Not Specified,Bachelor,3,4.0,4.0,0,3,285,0,1
+70270,jobs.ps,رئيس قسم الشبكات,I.T. & Software Engineering,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,6.0,6.0,0,3,285,0,1
+70271,jobs.ps,Store Manager,Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,High School,1,2.0,2.0,0,2,285,1,0
+70272,jobs.ps,محاسب,"Finance, Accounting & Economics",Hebron,Private Sector,Not Specified,Bachelor,3,4.0,4.0,0,1,285,0,1
+70273,jobs.ps,Ophthalmic Nurses,Medical & Public Health,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,2,285,1,0
+70274,jobs.ps,Human Resources Associate,Human Resources,Gaza,NGO / Non-Profit,Not Specified,High School,1,6.0,6.0,0,3,285,1,0
+70275,jobs.ps,مسؤول تطوير أسواق التصدير,"Development Studies, Economics & International Cooperation",Nablus,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,4,285,0,1
+70278,jobs.ps,Obstetrician Gynaecologist Cover,Medical & Public Health,Hebron,Private Sector,Not Specified,Bachelor,3,-1.0,1.0,1,3,285,1,0
+70283,jobs.ps,محاسب-ة,"Finance, Accounting & Economics",Gaza,Private Sector,Not Specified,Bachelor,3,4.0,4.0,0,1,285,0,1
+70284,jobs.ps,Field Researchers (Enumerators),Social Science & Community Studies,Jerusalem,NGO / Non-Profit,Not Specified,Diploma,2,0.0,0.0,0,3,285,1,0
+70286,jobs.ps,مدير/ة فرع – الخليل,Sales & Marketing,Hebron,NGO / Non-Profit,Not Specified,Bachelor,3,3.0,3.0,0,4,285,0,1
+70287,jobs.ps,WATSAN Officer,Engineering,Gaza,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,1,0
+70288,jobs.ps,Access & Security Officer,Business & Administration,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,4,285,1,0
+70289,jobs.ps,فني مختبر صيدلة,Medical & Public Health,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,3,285,0,1
+70290,jobs.ps,Hygiene Promotion /Community Mobilization Activity Manager,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,6,285,1,0
+70292,jobs.ps,Project Coordinator,Business & Administration,Jerusalem,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,1,0
+70293,jobs.ps,Technical Expert,Social Science & Community Studies,Jerusalem,Private Sector,Not Specified,Master,4,5.0,5.0,0,2,285,1,0
+70297,jobs.ps,مندوب/ة مبيعات,Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+70303,jobs.ps,ميسر/ة التعلم الاجتماعي والعاطفي والرفاه,Social Science & Community Studies,Gaza,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,5,285,0,1
+70304,jobs.ps,طبيب نفسي | Psychiatrist,Medical & Public Health,Gaza,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,4,285,1,1
+70305,jobs.ps,مساعد/ة الدمج,Social Science & Community Studies,Gaza,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,2,285,0,1
+70306,jobs.ps,أخصائي/ة الحماية من الاستغلال والانتهاك الجنسيين PSEA,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,7,285,1,1
+70307,jobs.ps,أخصائي النوع الاجتماعي والإدماج,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,4,285,0,1
+70308,jobs.ps,Research Assistant,Science & Research,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,1,0
+70309,jobs.ps,Key Account Manager,Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,3,285,1,0
+70310,jobs.ps,Logistics Coordinator,Transportation & Logistics,West Bank,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,2,285,1,0
+70311,jobs.ps,موظفي معرض,Sales & Marketing,Jenin,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,0,1
+70312,jobs.ps,عامل او عاملة نظافة,Cleaning & Maintenance,Ramallah & Al-Bireh,Private Sector,Not Specified,High School,1,1.0,1.0,0,4,285,0,1
+70314,jobs.ps,مدير إنتاج,Engineering,Nablus,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+70315,jobs.ps,موظف/ة مبيعات – Sales Associate,Sales & Marketing,Nablus,Private Sector,Not Specified,Diploma,2,1.0,1.0,0,5,285,1,1
+70316,jobs.ps,Monitoring & Analysis Officer,"Development Studies, Economics & International Cooperation",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,4.0,4.0,0,4,285,1,0
+70319,jobs.ps,Watsan Technician - Hospital (MFH),Medical & Public Health,Gaza,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,5,285,1,0
+70320,jobs.ps,Electrician كهربائي,Medical & Public Health,Gaza,Private Sector,Not Specified,Diploma,2,1.0,1.0,0,2,285,1,1
+70321,jobs.ps,Medicines Dispenser (Female Only),Medical & Public Health,Gaza,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,4,285,1,0
+70322,jobs.ps,RO Watsan Technician - Gaza فني مياه وإصحاح,Medical & Public Health,Gaza,Private Sector,Not Specified,Diploma,2,1.0,1.0,0,8,285,1,1
+70323,jobs.ps,Stretcher Bearer حامل نقالة,Medical & Public Health,Gaza,NGO / Non-Profit,Not Specified,High School,1,1.0,1.0,0,4,285,1,1
+70324,jobs.ps,رئيس قسم تنسيق المشاريع,Education & Training,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,6.0,6.0,0,4,285,0,1
+70325,jobs.ps,مهندس مشتريات,Engineering,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,8.0,8.0,0,2,285,0,1
+70326,jobs.ps,محاسب/ة,"Finance, Accounting & Economics",Hebron,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,1,285,0,1
+70327,jobs.ps,مندوب مبيعات,Sales & Marketing,Hebron,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,0,1
+70328,jobs.ps,مساعد /ة اداري/ة,Business & Administration,Nablus,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,3,285,0,1
+70329,jobs.ps,موظف/ة تنسيق مشاريع ودعم إداري,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,5,285,0,1
+70330,jobs.ps,Public Relations Specialist,Public Relations,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,4.0,4.0,0,3,285,1,0
+70331,jobs.ps,محامي/ محامية,Legal,Jerusalem,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,2,285,0,1
+70332,jobs.ps,MarCom Manager,Sales & Marketing,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,7.0,7.0,0,2,285,1,0
+70333,jobs.ps,Human Resources Officer,Human Resources,Jerusalem,NGO / Non-Profit,Not Specified,Master,4,0.0,0.0,0,3,285,1,0
+70335,jobs.ps,فني تصوير طبي,Medical & Public Health,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,3,285,0,1
+70339,jobs.ps,موظف مخازن,"Finance, Accounting & Economics",Nablus,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,2,285,0,1
+70340,jobs.ps,فني مشاغل هندسية,Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,3,285,0,1
+70341,jobs.ps,محاسبة,"Finance, Accounting & Economics",Nablus,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,1,285,0,1
+70342,jobs.ps,Public Relations Officer – موظفة علاقات عامة,Public Relations,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,2.0,2.0,0,7,285,1,1
+70343,jobs.ps,Watchman,Transportation & Logistics,Gaza,Private Sector,Not Specified,High School,1,-1.0,1.0,1,1,285,1,0
+70344,jobs.ps,Food Security and Livelihoods (FSL) Officer,"Human Rights, Gender & Protection",Gaza,Private Sector,Not Specified,Bachelor,3,1.0,1.0,0,6,285,1,0
+70345,jobs.ps,ميسر ومثقف,Social Science & Community Studies,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,0,1
+70347,jobs.ps,Logistics Assistant / Driver,Transportation & Logistics,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,1.0,1.0,0,4,285,1,0
+70348,jobs.ps,أمين صندوق,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,2,285,0,1
+70349,jobs.ps,Anesthesia Technician,Medical & Public Health,Bethlehem,NGO / Non-Profit,Not Specified,Diploma,2,1.0,1.0,0,2,285,1,0
+70350,jobs.ps,منسق ميداني,Languages and Translation,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,0,1
+70351,jobs.ps,عامل نظافة و بستاني,Cleaning & Maintenance,Bethlehem,Private Sector,Not Specified,Diploma,2,1.0,1.0,0,4,285,0,1
+70352,jobs.ps,مسؤول دائرة التحصيل,"Finance, Accounting & Economics",Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,Bachelor,3,5.0,5.0,0,3,285,0,1
+70355,jobs.ps,Digital Products Owner (Banking & FinTech),Sales & Marketing,Ramallah & Al-Bireh,Private Sector,Not Specified,Diploma,2,2.0,2.0,0,6,285,1,0
+70357,jobs.ps,Monitoring & Evaluation (M&E) Officer,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,5,285,1,0
+70358,jobs.ps,Product Owner,I.T. & Software Engineering,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,2,285,1,0
+70363,jobs.ps,موظف خدمات,Medical & Public Health,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,High School,1,1.0,1.0,0,2,285,0,1
+70364,jobs.ps,IT Help Desk Specialist,I.T. & Software Engineering,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,2.0,2.0,0,4,285,1,0
+70369,jobs.ps,Cybersecurity Specialist,I.T. & Software Engineering,Nablus,NGO / Non-Profit,Not Specified,Bachelor,3,5.0,5.0,0,2,285,1,0
+70372,jobs.ps,Technical Activity Supervisor (Logistics/ICT),Engineering,Gaza,Private Sector,Not Specified,Bachelor,3,2.0,2.0,0,4,285,1,0
+70373,jobs.ps,موظفة خدمات,Medical & Public Health,Ramallah & Al-Bireh,NGO / Non-Profit,Not Specified,High School,1,1.0,1.0,0,2,285,0,1
+70375,jobs.ps,Explosive Ordnance Risk Education (EORE) Agent,Education & Training,Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,6,285,1,0
+70376,jobs.ps,Finance Officer,"Finance, Accounting & Economics",West Bank,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,1,0
+70377,jobs.ps,Sales & Service Coordinator,Medical & Public Health,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,4,285,1,0
+70379,jobs.ps,Finance Officer,"Finance, Accounting & Economics",Gaza,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,2,285,1,0
+70380,jobs.ps,Receptionist & HR Assistant,Human Resources,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,4,285,1,0
+70381,jobs.ps,موظف ضبط التكاليف والمشتريات Cost Control & Procurement,"Finance, Accounting & Economics",Nablus,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,8,285,1,1
+70382,jobs.ps,Head of Projects Division,Business & Administration,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,0.0,0.0,0,4,285,1,0
+70385,jobs.ps,Advisor- (Entrepreneurship and Remote Work),Social Science & Community Studies,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,7.0,7.0,0,5,285,1,0
+70390,jobs.ps,Advocacy and Communications Officer,Public Relations,Jerusalem,Private Sector,Not Specified,Bachelor,3,3.0,3.0,0,4,285,1,0
+70391,jobs.ps,Humanitarian Programme Manager,Other,Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,3,285,1,0
+70393,jobs.ps,Senior Accountant,"Finance, Accounting & Economics",Ramallah & Al-Bireh,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,2,285,1,0
+70396,jobs.ps,رئيس قسم المحاسبة الداخلية,"Finance, Accounting & Economics",Tulkarm,Private Sector,Not Specified,Bachelor,3,5.0,5.0,0,4,285,0,1
+os_288467292,opensooq.com,نشر منتجات تسويق انلاين,"Marketing, Handcrafts",Jerusalem,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,4,1078,0,1
+os_288469688,opensooq.com,مطلوب محاسب ذكر,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,3,186,0,1
+os_288481106,opensooq.com,مطلوب موظف مطاعم شعبية فلافل و قلايات,"Hospitality, Chef - Cook",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,7,946,0,1
+os_288488494,opensooq.com,مروّجة منتجات - Booth,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,4,177,1,1
+os_288502104,opensooq.com,مطلوب موظف شركة كمبيوتر,"Technicians & Craftsmen, Computer Engineer",Jenin,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,4,172,0,1
+os_288502834,opensooq.com,رسامه اتوكاد,"Engineering, Architectural Engineer",Hebron,Private Sector,Part Time,Diploma,2,3.0,3.0,0,2,1102,0,1
+os_288506662,opensooq.com,مطلوب محاسب,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,2,186,0,1
+os_288509526,opensooq.com,محاسب ذو خبرة وعلى معرفة باللغة العبرية قراءة وكتابة ومحادثة,"Accounting & Finance, Accountant",Bethlehem,Private Sector,Limited,Bachelor,3,3.0,3.0,0,10,161,0,1
+os_288509940,opensooq.com,مساعد شيف مطعم وجبات سريعة,"Hospitality, Help Chef",Nablus,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,5,1042,0,1
+os_288509972,opensooq.com,مهندس و مسرف منجره,"Engineering, Carpenter",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,0.0,0.0,0,4,171,0,1
+os_288514216,opensooq.com,شركة مفروشات الرائد للاثاث,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,161,0,1
+os_288517110,opensooq.com,مطلوب معلم شاورما للعمل بمستر بيكر رفيديا,"Hospitality, Shawerma Cook",Nablus,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,7,980,0,1
+os_288518118,opensooq.com,مدير حساب مبيعات الشركات والمؤسسات / الجنوب ( الخليل وبيت لحم ).,"IT, Account Manager",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,12,186,0,1
+os_288518356,opensooq.com,Black diamond,"Hospitality, Barista",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,2,1044,1,0
+os_288519506,opensooq.com,موظف وعامل,"Sales, Operations Officer",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,2,173,0,1
+os_288529238,opensooq.com,مطلوب عامل,"Hospitality, Handcrafts",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,2,159,0,1
+os_288541388,opensooq.com,ملحمة الحمزاوي,"Technicians & Craftsmen, Butcher",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,2,178,0,1
+os_288548776,opensooq.com,مندوب مبيعات,"Drivers & Delivery, Sales Agent",Tulkarm,Private Sector,Freelance,Other / Unspecified,0,3.0,3.0,0,2,1049,0,1
+os_288554840,opensooq.com,موظف من مدينة جنين فقط للعمل لمدة مؤقتة للتحميل والتنزيل والتنظيف وان يكون معه رخصة قيادة و,"Cleaning, Loading & Unloading Worker",Jenin,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,17,1073,0,1
+os_288555682,opensooq.com,مندوب مبيعات فلاتر سيارات,"Sales, Sales Agent",Hebron,Private Sector,Full Time,High School,1,1.0,1.0,0,4,161,0,1
+os_288566224,opensooq.com,فني تجليس بودي سيارات,"Automotive, Auto Body Mechanic",Nablus,Private Sector,Full Time,Diploma,2,3.0,3.0,0,4,173,0,1
+os_288579328,opensooq.com,سكرتيرة لدى مركز حرباوي للتصوير الطبي,"Medicine, Secretary",Hebron,Private Sector,Full Time,High School,1,-1.0,1.0,1,6,177,0,1
+os_288581224,opensooq.com,محاسب لدى شركة الجوهرة للتنظيف والحراسات,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Limited,Bachelor,3,1.0,1.0,0,6,186,0,1
+os_288603466,opensooq.com,مطلوب نجار العمل لشركة النافز لصناعة لتجارة وصناعة الاثاث,"Technicians & Craftsmen, Carpenter",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,9,1112,0,1
+os_288603684,opensooq.com,عامل توصيل طلبات اكل منطقة المناره,"Hospitality, Kitchen Worker",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,6,1037,0,1
+os_288606962,opensooq.com,مطلوب محاسبة للعمل في معرض انارة وثريات,"Accounting & Finance, Accountant",Bethlehem,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,7,186,0,1
+os_288611742,opensooq.com,مطلوب شاب للانضمام لعائلة poloclassic,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,5,177,1,1
+os_288614918,opensooq.com,مطلوب موظفة تسويق و تمويل,"Sales, Digital Marketing Specialist",Hebron,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,5,177,0,1
+os_288629454,opensooq.com,تسويق و مندوب/ة مبيعات - منتجات صحية,"Sales, Telemarketing Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,7,161,0,1
+os_288630896,opensooq.com,مسوق الكتروني,"Sales, Digital Marketing Specialist",Hebron,Private Sector,Part Time,Diploma,2,1.0,1.0,0,2,159,0,1
+os_288632722,opensooq.com,موظف سوبر ماركت,"Sales, Cashier",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,3,177,0,1
+os_288645346,opensooq.com,مطلوب موضفة (سوشل ميديا),"Marketing, Social Media Specialist",Ramallah & Al-Bireh,Private Sector,Freelance,High School,1,1.0,1.0,0,4,978,0,1
+os_288652906,opensooq.com,تعلن شركة **ستيرلس للمصاعد** عن حاجتها لتوظيف كفاءات متميزة للانضمام إلى فريق عملها,"Technicians & Craftsmen, Elevators Installation & Maintenance Technician",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,13,160,0,1
+os_288653450,opensooq.com,شركة سما الأهلية للإنشاءات,"Accounting & Finance, Financial Manager",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,165,0,1
+os_288657954,opensooq.com,وظيفة شاغرة محاسبة,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,3,186,0,1
+os_288660472,opensooq.com,مطلوب معلم سلطات ، ومطلوب موظف للنظافة مستر بيكر رفيديا,"Hospitality, Kitchen Worker",Nablus,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,10,1056,0,1
+os_288662168,opensooq.com,مندوب مبيعات منطقة الوسط لدى شركة فاركو,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,7,177,0,1
+os_288670218,opensooq.com,فني كهرباء. التواصل مع محمد ابو قرع الرقم مرفق في وصف الوظيفة,"Technicians & Craftsmen, Electrician",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,12,159,0,1
+os_288671420,opensooq.com,مطلوب سائق تكسي عمومي,"Drivers & Delivery, Public Driver",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,4,582,0,1
+os_288678978,opensooq.com,شركة البري للمصاعد وانظمة الطاقه - وظيغة سكرتاريه اداريه,"Administrative Support, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,9,161,0,1
+os_288690894,opensooq.com,مطلوب امين مستودع للعمل لدى شركة نجمة بيت لحم للصناعات البلاستيكية,"Administrative Support, Storekeeper",Bethlehem,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,11,1059,0,1
+os_288701942,opensooq.com,عامل تحضير طلبيات في مخزن جراند مارك للأحذية,"Sales, Product Assembly Worker",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,3.0,3.0,0,8,1058,0,1
+os_288704040,opensooq.com,وظيفة محاسبة شاغرة لدى متجر بقجة الالكتروني للادوات المنزلية,"Accounting & Finance, Accountant",Jenin,Private Sector,Full Time,Bachelor,3,-1.0,1.0,1,9,161,0,1
+os_288723194,opensooq.com,مطلوب موظفات اتصال هاتفي( تليماركت),"Sales, Call Center Representative",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,5,177,0,1
+os_288735828,opensooq.com,مطلوب موظف للعمل في محل إطارات للسيارات في الخليل شارع السلام,"Sales, Car Inspection Mechanic",Hebron,Private Sector,Freelance,Other / Unspecified,0,0.0,0.0,0,11,173,0,1
+os_288737916,opensooq.com,محاسبة مبيعات,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,161,0,1
+os_288738734,opensooq.com,تعلن شركة الديار للتعبئة و التغليف عن حاجتها لـ: مهندس خطوط إنتاج وتعبئة,"Engineering, Industrial Engineer",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,13,160,0,1
+os_288741790,opensooq.com,مبيعات اونلاين - بدوام مكتبي,"Sales, Telesales Agent",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,5,161,0,1
+os_288742254,opensooq.com,مطلوب موظفين للعمل لدى شركة ميترو للحج والعمرة والسياحة والسفر - رام الله,"Travel & Tourism, Reservations Officer",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,13,163,0,1
+os_288746940,opensooq.com,مطلوب محاسبة في مصنع باطون في قرية العوجا,"Accounting & Finance, Accountant",Jericho,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,8,161,0,1
+os_288751020,opensooq.com,مندوب مبيعات,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,177,0,1
+os_288752364,opensooq.com,مطلوب كهربائي سيارات,"Technicians & Craftsmen, Auto Electrician",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,3,160,0,1
+os_288752738,opensooq.com,حلاق عندو خبرة بصالون الحن وسط البلد,"Technicians & Craftsmen, Barber",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,1.0,1.0,0,7,276,0,1
+os_288758578,opensooq.com,موظف مبيعات وتسويق,"Marketing, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Diploma,2,1.0,1.0,0,3,177,0,1
+os_288761112,opensooq.com,مطلوب موظف/ موظفة باريستا للعمل في كوفي شوب ومطعم زمن,"Hospitality, Barista",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,10,1045,0,1
+os_288774912,opensooq.com,عامل باطون,"Human Resources, Handcrafts",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,2,159,0,1
+os_288781770,opensooq.com,توفر عمل اضافي من المنزل من 3-4 ساعات باليوم من مهتم يتواصل معي واتساب,"Sales, Sales Agent",Jerusalem,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,14,177,0,1
+os_288791978,opensooq.com,مطلوب موظف لاستلام موقع الويب سايت لدى محلات ماجستي,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,9,159,0,1
+os_288792358,opensooq.com,مطلوب محاسب,"Marketing, Accountant",Jerusalem,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,2,161,0,1
+os_288795650,opensooq.com,مطلوب مهندسة ديكور أو مهندسة بناء,"Engineering, Architectural Engineer",Tulkarm,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,6,159,0,1
+os_288796472,opensooq.com,مطلوب عمال للعمل في منشار حجر,"Industrial & Retail, Production Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,6,171,0,1
+os_288811038,opensooq.com,مطعم في الخليل,"Hospitality, Handcrafts",Hebron,Private Sector,Part Time,Other / Unspecified,0,1.0,1.0,0,3,171,0,1
+os_288830634,opensooq.com,* موظفة مبيعات وإدارة سوشيل ميديا – فرصة عمل في محل أطفل,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,12,924,0,1
+os_288831472,opensooq.com,شركة بيع ابواب داخليه,"Marketing, Secretary",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,4,163,0,1
+os_288845020,opensooq.com,وظيفة شاغرة محاسب,"Sales, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,3,161,0,1
+os_288847514,opensooq.com,مطلوب موظف تصوير ومحتوى إبداعي,"Marketing, Photographer",Hebron,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,5,966,0,1
+os_288851288,opensooq.com,مؤسسة ابوعادل خضير العروسة البيضاء العنوان : نابلس دخلة كراج طول كرم مقابل البكري كوز متكس و سلفي مو,"Sales, Retail Sales Agent",Nablus,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,19,177,0,1
+os_288851600,opensooq.com,مطلوب مندوب مبيعات,"Sales, Sales Agent",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,3,177,0,1
+os_288861338,opensooq.com,محامية للعمل لدى مكتب اليامن لخدمات التأمين,"Legal, General Practice Lawyer",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,7,428,0,1
+os_288864628,opensooq.com,محل ابواب داخليه ام الشرايط,"Administrative Support, Secretary",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,5,163,0,1
+os_288865952,opensooq.com,مطلوب محاسب خبرة لا تقل عن 3 سنوات,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,8,186,0,1
+os_288868944,opensooq.com,اعلان توظيف في شوبر ماركت,"Customer Service, Production Worker",Jenin,Private Sector,Part Time,Other / Unspecified,0,1.0,1.0,0,5,171,0,1
+os_288879230,opensooq.com,مطلوب ماحسبه/محاسب,"Accounting & Finance, Accountant",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,161,0,1
+os_288882826,opensooq.com,شركة ايلا مور لصناعة وتجارة مستحضرات التجميل,"Beauty & Health, Sales Agent",Hebron,Private Sector,Freelance,High School,1,1.0,1.0,0,7,177,0,1
+os_288883496,opensooq.com,مطلوب مهندس طاقه شمسيه,"Engineering, Electrical Engineer",Bethlehem,Private Sector,Full Time,Bachelor,3,-1.0,1.0,1,4,210,0,1
+os_288883856,opensooq.com,مطلوب موظف للعمل في مجال الحلويات الغربية,"Hospitality, Production Worker",Nablus,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,7,171,0,1
+os_288900184,opensooq.com,موظف مبيعات في شركة عقارية,"Sales, Sales Manager",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,5,177,0,1
+os_288912004,opensooq.com,مطلوب موظفات للعمل في مصنع تمر,"Technicians & Craftsmen, Handcrafts",Nablus,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,6,159,0,1
+os_288917608,opensooq.com,مطلوب مندوب/ة محلات في رام الله — دوام مرن، ودخلك حسب إنجازك,"Marketing, Sales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,12,178,0,1
+os_288918254,opensooq.com,شركه روزانا للاستيراد والتوزيع,"Sales, Sales Agent",Hebron,Private Sector,Part Time,Other / Unspecified,0,0.0,0.0,0,4,966,0,1
+os_288934788,opensooq.com,مندوب مبيعات كاش فان لمنطقة طولكرم ونابلس فقط,"Sales, Sales Agent",Nablus,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,8,161,0,1
+os_288936958,opensooq.com,إعلان توظيف مصمم داخلي لدى شركة أمتار للتشطيبات الهندسية,"Engineering, Interior Designer",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,9,159,0,1
+os_288943950,opensooq.com,فرصة شراكة: مطلوب مهندس طاقة شمسية شريك (مؤسس مشارك / Co-founder),"Engineering, Electrical Engineer",Bethlehem,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,11,160,1,1
+os_288944478,opensooq.com,مطلوب موظف/ة تصوير وصناعة فيديوهات (Video Creator & Videographer),"Marketing, Videographer",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,9,990,1,1
+os_288963948,opensooq.com,خدمة عملاء ودعم فني,"Customer Service, Help Desk & IT Support",Jenin,Private Sector,Full Time,Diploma,2,1.0,1.0,0,4,161,0,1
+os_288967750,opensooq.com,الاسرة للتصفيات,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,2,177,0,1
+os_288989440,opensooq.com,اشريك راس مال يا مطعم قائم شغال,"Hospitality, Beautician",Bethlehem,Private Sector,Consultancy / Contract,Diploma,2,-1.0,1.0,1,7,161,0,1
+os_289014182,opensooq.com,ويبنار الذكاء الاصطناعي Ai,"Marketing, Sales Manager",Hebron,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,4,177,1,1
+os_289014964,opensooq.com,عامل انتاج في مصنع نايلون منطقة تفوح يشترط الخبره مسبقاً في مجال العمل,"Industrial & Retail, Production Worker",Hebron,Private Sector,Full Time,High School,1,1.0,1.0,0,13,171,0,1
+os_289052082,opensooq.com,Supervisor,"Hospitality, Restaurant Manager",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,0.0,0.0,0,1,1054,1,0
+os_289070872,opensooq.com,صيانة إلكترونيات,"Technicians & Craftsmen, Handcrafts",Bethlehem,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,2,1092,0,1
+os_289071878,opensooq.com,مطلوب مصممة جرافيك شركة طبعة,"Design, Graphic Designer",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,5,916,0,1
+os_289078458,opensooq.com,مطلوب موظفين لإدارة صفحات ومبيعات أونلاين,"Sales, Telesales Agent",Hebron,Private Sector,Full Time,Diploma,2,-1.0,1.0,1,6,177,0,1
+os_289101510,opensooq.com,موظف مبيعات وتسويق,"Sales, Customer Care Manager",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,3,161,0,1
+os_289119804,opensooq.com,مطلوب فنيّا صيانة أجهزة كهربائية ومعدات مطاعم (عدد 2),"Technicians & Craftsmen, Mechanical Maintenance Technician",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,9,160,0,1
+os_289126020,opensooq.com,مواضف الللبيع في سوبر ماركت ع الكاش,"Sales, Roastery Seller",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,7,177,0,1
+os_289126934,opensooq.com,شاغر وظيفي (سكرتيرا هندسية),"Engineering, Secretary",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,4,177,0,1
+os_289129566,opensooq.com,مندوب/ة مبيعات لشركة طبيه,"Sales, Medical Representative",Nablus,Private Sector,Part Time,Other / Unspecified,0,-1.0,1.0,1,4,159,0,1
+os_289133706,opensooq.com,تعلن شركة بيج كاسيل جيمنج عن حاجتها لموظفين (باريستا، سيرفس، مساعد شيف) في الفترة المسائية,"Customer Service, Customer Care Representative",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,15,1016,0,1
+os_289167056,opensooq.com,معلم ذو خبرة بمعط وتنظيف الجاج,"Marketing, Product Assembly Worker",Jenin,Private Sector,Freelance,Other / Unspecified,0,0.0,0.0,0,6,1090,0,1
+os_289171748,opensooq.com,مدير متجر – LOFT ICON Mall (Surda),"Industrial & Retail, Sales Manager",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,7,177,1,1
+os_289173212,opensooq.com,مهندس تصميم إنشائي,"Design, Civil Engineer",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,3,864,0,1
+os_289174188,opensooq.com,مطلوب محاسب/محاسبة,"Accounting & Finance, Accountant",Bethlehem,Private Sector,Limited,Bachelor,3,1.0,1.0,0,2,161,0,1
+os_289177396,opensooq.com,فرصة عمل في مخزن لتحضير طرود الزبائن لشركة أحذية اونلاين في الخليل - شارع أضواء المدينة,"Marketing, Packaging Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,16,171,0,1
+os_289195152,opensooq.com,مندوب مبيعات كاش فان,"Sales, Sales Agent",Jenin,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,4,161,0,1
+os_289201164,opensooq.com,مطلوب موزع مع سيارته الخاصّة لتوزيع اصناف حلويات,"Sales, Sales Agent",Nablus,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,8,177,0,1
+os_289216752,opensooq.com,موظفين للعمل لدى شركة ميترو للحج والعمرة,"Sales, Reservations Officer",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,7,177,0,1
+os_289229230,opensooq.com,طاقم تعليمي,"Education, Elementary Teacher",Hebron,Private Sector,Part Time,Bachelor,3,-1.0,1.0,1,2,1060,0,1
+os_289264456,opensooq.com,إعلان توظيف – كراج مراد غيث – عناتا,"Automotive, Trucks Mechanic",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,8,163,0,1
+os_289275584,opensooq.com,روضة خاصة في الخليل,"Education, Kindergarten Teacher",Hebron,Private Sector,Full Time,High School,1,-1.0,1.0,1,4,163,0,1
+os_289307164,opensooq.com,تسويق الكتروني,"Sales, Digital Marketing Specialist",Gaza,Private Sector,Freelance,High School,1,-1.0,1.0,1,2,159,0,1
+os_289313174,opensooq.com,مطلوب موظف خدمة عملاء ومتابعة أعطال (فني / IT),"IT, Customer Care Representative",Jerusalem,Private Sector,Full Time,Diploma,2,-1.0,1.0,1,9,977,1,1
+os_289314576,opensooq.com,مدرسة اشرف لتعليم السياقة,"Administrative Support, Secretary",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,4,177,0,1
+os_289351228,opensooq.com,متطوع في مؤسسه خيريه,"Sales, Advertising Agent",Jerusalem,Private Sector,Limited,Other / Unspecified,0,-1.0,1.0,1,4,161,0,1
+os_289355688,opensooq.com,مطلوب سائق تكسي,"Drivers & Delivery, Public Driver",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,3,582,0,1
+os_289367626,opensooq.com,مطلوب موظفات للعمل في مخبز في نابلس,"Hospitality, Baker",Nablus,Private Sector,Part Time,Other / Unspecified,0,-1.0,1.0,1,7,1073,0,1
+os_289372406,opensooq.com,موظفات مبيعات عبر الهاتف,"Sales, Telemarketing Agent",Bethlehem,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,4,1026,0,1
+os_289382238,opensooq.com,معلم شاورما,"Hospitality, Shawerma Cook",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,2,1021,0,1
+os_289383386,opensooq.com,مطلوب مسوّقين، خبراء إعلانات ممولة، ومحترفي تواصل مع العملاء,"Sales, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,9,159,0,1
+os_289389498,opensooq.com,مطلوب عمال للعمل في شركة صيانة سيارات,"Automotive, Auto Paint Mechanic",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,7,173,0,1
+os_289406268,opensooq.com,حداد حداده,"Technicians & Craftsmen, Welder",Nablus,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,2,159,0,1
+os_289407266,opensooq.com,موظف مبيعات وتسويق رقمي وعلاقات عامة,"Sales, Digital Marketing Specialist",Tulkarm,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,6,177,0,1
+os_289408534,opensooq.com,موظف في مخبز,"Technicians & Craftsmen, Handcrafts",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,3,1037,0,1
+os_289408738,opensooq.com,عمال تحميل وتنزيل,"Drivers & Delivery, Loading & Unloading Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,3,1140,0,1
+os_289413942,opensooq.com,تركيب ابواب,"Technicians & Craftsmen, Carpenter",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,2,1173,0,1
+os_289424472,opensooq.com,موظفات لمصنع تمور ب اريحا,"Industrial & Retail, Handcrafts",Nablus,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,5,171,0,1
+os_289442342,opensooq.com,مطلوب مصمم/ة ديكور لصالح مكتب Render,"Design, Interior Designer",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,6,159,1,1
+os_289443680,opensooq.com,مهندسة مدنية - قسم مبيعات عقارية,"Sales, Civil Engineer",Ramallah & Al-Bireh,Private Sector,Part Time,Bachelor,3,-1.0,1.0,1,6,864,0,1
+os_289446072,opensooq.com,منسق مشاريع,"Administrative Support, Administrative Assistant",Ramallah & Al-Bireh,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,2,163,0,1
+os_289446544,opensooq.com,موظقة لادارة المخزن وتحضير الطلبيات لصفحة اونلاين لملابس الاطفال و الصبايا,"Sales, Warehouse - Inventory Manager",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,11,177,0,1
+os_289447536,opensooq.com,موظفة مسؤولة عن ادارة المخزون وتحضير الطلبيات لصفحة اونلاين لملابس الاطفال وملابس صبايا,"Sales, Storekeeper",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,13,966,0,1
+os_289448888,opensooq.com,موظف باريستا,"Hospitality, Barista",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,3.0,3.0,0,2,1002,0,1
+os_289460194,opensooq.com,مطلوب موظفة متخصصة في إدارة الإعلانات الممولة والتسويق الإلكتروني – العمل عن بُعد,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Freelance,Bachelor,3,1.0,1.0,0,13,159,0,1
+os_289475064,opensooq.com,متوفر فرصه لتطور حياتك الماديه مهتم تواصل خاص,"Sales, Digital Marketing Specialist",Hebron,Private Sector,Part Time,High School,1,1.0,1.0,0,8,159,0,1
+os_289495206,opensooq.com,(فرصة عمل اونلاين )من المنزل,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,5,159,0,1
+os_289498578,opensooq.com,مندوب/ة مبيعات كوزمتكس على نسبة بيع من غير راتب,"Beauty & Health, Sales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,High School,1,3.0,3.0,0,9,178,0,1
+os_289506064,opensooq.com,إعلان توظيف موظف إداري ومتابعة مشاريع وعطاءات,"Accounting & Finance, Account Manager",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,7,186,0,1
+os_289510520,opensooq.com,موظفة تسويق عقارات,"Sales, Digital Marketing Specialist",Jerusalem,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,3,159,0,1
+os_289520512,opensooq.com,إعلان توظيف: محاسبة (دوام كامل),"Accounting & Finance, Carpenter",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,5,171,0,1
+os_289537352,opensooq.com,فرصه عمل مميزه,"Engineering, Civil Engineer",Bethlehem,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,3,864,0,1
+os_289541856,opensooq.com,موظفة كاشير,"Hospitality, Cashier",Ramallah & Al-Bireh,Private Sector,Full Time,Diploma,2,3.0,3.0,0,2,177,0,1
+os_289545752,opensooq.com,موظف وفني تشغيل وصيانة مصنع,"Technicians & Craftsmen, Mechanical Maintenance Technician",Ramallah & Al-Bireh,Private Sector,Full Time,Diploma,2,3.0,3.0,0,5,160,0,1
+os_289554690,opensooq.com,مندوب مبيعات وتوزيع مع سياره,"Sales, Sales Agent",Nablus,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,5,161,0,1
+os_289558172,opensooq.com,موظف موارد بشرية,"Industrial & Retail, Human Resource Officer",Nablus,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,3,161,0,1
+os_289567124,opensooq.com,مطلوب موظفه خدمه عملاء و متابعه طرود,"Customer Service, Customer Care Representative",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,7,1002,0,1
+os_289571292,opensooq.com,مطلوب مصممة او مصورة,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,177,0,1
+os_289578906,opensooq.com,معلم كوي للعمل في محل دراي كلين,"Technicians & Craftsmen, Dry Clean Worker",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,7,996,0,1
+os_289589556,opensooq.com,شاغر وظيفي _ مبيعات اون لاين,"Sales, Social Media Specialist",Nablus,Private Sector,Freelance,Bachelor,3,1.0,1.0,0,6,947,0,1
+os_289590978,opensooq.com,مطلوب مندوب مبيعات ميداني لديه خبرة سابقة في بيع الخدمات والاشتراكات للشركات وأصحاب الأعمال (B2B).,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,Bachelor,3,1.0,1.0,0,15,177,1,1
+os_289599982,opensooq.com,مندوب مبيعات,"Sales, Sales Agent",Jericho,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,2,933,0,1
+os_289610090,opensooq.com,يعلن برج فلسطين في رام الله عن حاجته الى محاسب,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,10,186,0,1
+os_289611222,opensooq.com,انضم إلى فريق أَوْج AWJ – فرص عمل في المجالات الإبداعية والتسويقية والإنتاج الإعلامي,"Marketing, Graphic Designer",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,3.0,3.0,0,14,1019,1,1
+os_289611338,opensooq.com,وظيقة شاغرة,"Hospitality, Barista",Hebron,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,2,985,0,1
+os_289619554,opensooq.com,مطلوب مدير محل كمبيوتر وتقنية معلومات – خبرة في المبيعات وتجميع الأجهزة,"IT, Sales Manager",Tulkarm,Private Sector,Full Time,Diploma,2,3.0,3.0,0,12,177,0,1
+os_289639804,opensooq.com,اعلان توظيف مندوب مبيعات كاش فان في الخليل,"Sales, Sales Agent",Hebron,Private Sector,Full Time,High School,1,1.0,1.0,0,8,177,0,1
+os_289655034,opensooq.com,مطلوب معلمة لغة عربية وحقيبة مدرسية,"Education, Arabic Teacher",Bethlehem,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,6,165,0,1
+os_289658938,opensooq.com,وظيفة موظف داخل ملحمة,"Marketing, Handcrafts",Hebron,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,4,1121,0,1
+os_289685408,opensooq.com,وظيفه شاغره -محاسب مطعم قصر البارون,"Accounting & Finance, Accountant",Jenin,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,6,186,0,1
+os_289710724,opensooq.com,مطلوب منسق/ة ورد وزهور,"Technicians & Craftsmen, Florist",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,1.0,1.0,0,4,919,0,1
+os_289718416,opensooq.com,حلويات عزوز,"Industrial & Retail, Production Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,2,1128,0,1
+os_289736954,opensooq.com,مهندس مبيعات - أنظمة ميكانيكية,"Engineering, Mechanical Engineer",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,0.0,0.0,0,5,210,0,1
+os_289741006,opensooq.com,مطلوب موظفة لمكتب خدمات عامه واتصالات,"Sales, Copy Typing",Jenin,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,6,163,0,1
+os_289752024,opensooq.com,مطلوب مصممة جرافيك للانضمام إلى فريق العمل في الشركة الأهلية – فرش الهوى.,"Design, Graphic Designer",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,13,1032,0,1
+os_289756502,opensooq.com,مطلوب فني دهان وتجليس سيارات,"Technicians & Craftsmen, Auto Body Mechanic",Nablus,Private Sector,Full Time,Other / Unspecified,0,0.0,0.0,0,5,173,0,1
+os_289758354,opensooq.com,عامل سوبرماكت محترف تصفيط,"Cleaning, Loading & Unloading Worker",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,4,1123,0,1
+os_289765036,opensooq.com,مدير فرع بخبرة مبيعات لا تقل عن 3 سنوات,"Sales, Branch Manager",Jericho,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,9,157,0,1
+os_289774870,opensooq.com,إعلان توظيف مطلوب مسؤول عمليات,"Sales, Sales Agent",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,5,177,0,1
+os_289777202,opensooq.com,موظف مبيعات وتسويق اللكتروني,"Sales, Digital Marketing Specialist",Nablus,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,4,177,0,1
+os_289777684,opensooq.com,مطلوب موظف تسويق إلكتروني وإدارة صفحات التواصل الاجتماعي/ التواصل على الايميل فقط,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,12,159,0,1
+os_289781038,opensooq.com,سائق كاش فان,"Sales, Truck Driver",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,3,1161,0,1
+os_289782126,opensooq.com,مطلوب عامل لرامي سوبر كار,"Sales, Auto Electrician",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,5,160,0,1
+os_289782632,opensooq.com,مطلوب مصور فيديو وتسويق في عياده برام الله,"Marketing, Videographer",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,1.0,1.0,0,8,1004,0,1
+os_289784238,opensooq.com,LE LUXE - مبيعات مسائي,"Sales, Sales Agent",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,5,161,1,1
+os_289786716,opensooq.com,مطلوب حلاق معلم يستلم كرسي في الحاووز,"Technicians & Craftsmen, Barber",Hebron,Private Sector,Freelance,Other / Unspecified,0,0.0,0.0,0,7,171,0,1
+os_289789564,opensooq.com,فني تركيب ستائر و ديكور,"Technicians & Craftsmen, Operations Agent",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,5,161,0,1
+os_289789610,opensooq.com,موظف مبيعات ومدير محل,"Customer Service, Sales Manager",Nablus,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,4,163,0,1
+os_289791370,opensooq.com,كوفيشوب تركس2,"Customer Service, Barista",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,2,994,0,1
+os_289798716,opensooq.com,موظف سفرة (service) في مطعم,"Hospitality, Waiter - Waitress",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,3.0,3.0,0,5,978,1,1
+os_289800344,opensooq.com,وظائف شاغره في معهد سفراء فلسطين للغات والتدريب,"Education, English Teacher",Ramallah & Al-Bireh,Private Sector,Part Time,Master,4,3.0,3.0,0,8,218,0,1
+os_289800552,opensooq.com,مطلوب مراسلة,"Cleaning, Office Cleaning",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,2,1012,0,1
+os_289803654,opensooq.com,باريستافي كافية في مدينة دورا,"Technicians & Craftsmen, Barista",Hebron,Private Sector,Part Time,Other / Unspecified,0,1.0,1.0,0,5,958,0,1
+os_289811160,opensooq.com,تعلن شركة كومت لانظمه المعلومات عن رغبتها في توظيف مهندس/ة صيانة,"IT, Maintenance Engineer",Nablus,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,11,210,0,1
+os_289813192,opensooq.com,مطلوب محاسبة للعمل في مركز صيانة للمركبات -نابلس,"Accounting & Finance, Accountant",Nablus,Private Sector,Full Time,Diploma,2,3.0,3.0,0,8,186,0,1
+os_289815550,opensooq.com,موظفة مبيعات الكترونية وعناية بصفحات سوشيال ميديا توليب لانجري,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,9,177,0,1
+os_289816932,opensooq.com,موظفات تسويق ميداني,"Sales, Sales Agent",Nablus,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,3,177,0,1
+os_289829350,opensooq.com,*إعلان توظيف سائق باص*,"Drivers & Delivery, Bus Driver",Hebron,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,4,773,0,1
+os_289833962,opensooq.com,موظف تركيب أنظمة حماية وشبكات,"Technicians & Craftsmen, Network Engineer",Ramallah & Al-Bireh,Private Sector,Full Time,Diploma,2,3.0,3.0,0,5,241,0,1
+os_289836612,opensooq.com,موظفه مبيعات لدى محل أواعي,"Sales, Cashier",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,1.0,1.0,0,5,1032,0,1
+os_289837664,opensooq.com,إعلان توظيف مسؤولة متابعة حسابات وتحصيل,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,6,161,0,1
+os_289844292,opensooq.com,موظفة مبيعات في محل البسة,"Sales, Operations Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,5,161,0,1
+os_289849916,opensooq.com,معلم دروس خصوصية,"Education, Math Teacher",Hebron,Private Sector,Limited,Bachelor,3,-1.0,1.0,1,3,161,0,1
+os_289852046,opensooq.com,موظف/ة مبيعات وتسويق,"Customer Service, Customer Care Representative",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,3,161,0,1
+os_289854288,opensooq.com,مندوب مبيعات مناطق رام الله نابلس,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,6,953,0,1
+os_289862260,opensooq.com,"يعلن ""دكتور كراج"" (كراج ميكانيك ومحل قطع) عن توفر شاغر وظائفي بمسمى محاسبة","Accounting & Finance, Accountant",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,13,161,0,1
+os_289879974,opensooq.com,جليسة أطفال (Babysitter) – للعمل عند الطلب,"Cleaning, House Cleaning",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,3.0,3.0,0,7,680,1,1
+os_289884018,opensooq.com,محاسب مبتدا,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Diploma,2,-1.0,1.0,1,2,186,0,1
+os_289886800,opensooq.com,موظف/ة قسم الاستيراد,"Sales, Import & Export Officer",Jenin,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,3,962,0,1
+os_289889354,opensooq.com,محاسبه لشركه النخله,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,3,161,0,1
+os_289898086,opensooq.com,توظيف ألتيما,"Sales, Customer Care Representative",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,996,0,1
+os_289899166,opensooq.com,مصنع شيبس توزيع كاش فان محلات ومولات,"Sales, Retail Sales Agent",Jenin,Private Sector,Full Time,High School,1,3.0,3.0,0,7,161,0,1
+os_289924062,opensooq.com,مطلوب عامل انتاج,"Industrial & Retail, Production Worker",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,1.0,1.0,0,3,1128,0,1
+os_289929846,opensooq.com,مطلوب موظفين للعمل في مخازن شركة أبو عيشة,"Technicians & Craftsmen, Loading & Unloading Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,8,1088,0,1
+os_289937152,opensooq.com,مطلوب موظفات يُرجى الحضور شخصياً ارجو عدم الارسال او الاتصال,"Travel & Tourism, Secretary",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,10,163,0,1
+os_289944694,opensooq.com,مندوب مبيعات مع سيارة,"Sales, Sales Agent",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,161,0,1
+os_289946680,opensooq.com,معرض أدوات صحيه,"Sales, Social Media Specialist",Nablus,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,3,975,0,1
+os_289956182,opensooq.com,المركز التركي لزراعة الشعر والتجميل,"Beauty & Health, General Practitioner",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,5,358,0,1
+os_289964542,opensooq.com,مركز 123 التعليمي مدرس رياضيات,"Education, Math Teacher",Ramallah & Al-Bireh,Private Sector,Part Time,Bachelor,3,0.0,0.0,0,5,161,0,1
+os_289974212,opensooq.com,مطلوب طبيب جلديه او جراحه تجميليه,"Beauty & Health, Plastic Surgeon",Ramallah & Al-Bireh,Private Sector,Full Time,Doctorate,5,-1.0,1.0,1,6,161,0,1
+os_289988154,opensooq.com,مصممة جرافيك لدى مكتب دعاية في طوباس (قابلة للتعلم والممارسة),"Technicians & Craftsmen, Graphic Designer",Tubas,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,10,1008,0,1
+os_289991682,opensooq.com,عاملة تعبئة وتغليف بمصنع بلاستيك,"Industrial & Retail, Production Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,5,171,0,1
+os_290001620,opensooq.com,مطلوب شريك /ة أو مستأجر في مطعم وكفي رواق في منطقة بيت لحم بالقرب من محسوم مزموريا,"Administrative Support, Chef - Cook",Bethlehem,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,17,998,0,1
+os_290002140,opensooq.com,مطلوب خباز,"Accounting & Finance, Baker",Hebron,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,2,1073,0,1
+os_290003678,opensooq.com,شركه سنقرط,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,2,949,0,1
+os_290014602,opensooq.com,شركة سنقرط للتجاره العامة عناتا,"Sales, Retail Sales Agent",Jerusalem,Private Sector,Part Time,Bachelor,3,3.0,3.0,0,5,163,0,1
+os_290034872,opensooq.com,اعلان عمل كاشير سوبر ماركت,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,5,161,0,1
+os_290040096,opensooq.com,مطلوب محاسب مالي لدى شركة ابومنشار للمواد الغذائية,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,8,161,0,1
+os_290055240,opensooq.com,موظفة سكرتارية ومحاسبة,"Accounting & Finance, SEO Specialist",Ramallah & Al-Bireh,Private Sector,Full Time,Diploma,2,-1.0,1.0,1,3,992,0,1
+os_290108254,opensooq.com,مطلوب مندوب مبيعات عبر الهاتف والمواقع الاجتماعية,"Sales, Telesales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,7,177,0,1
+os_290119470,opensooq.com,متوفر فرصة عمل موظف مبيعات,"Sales, Sales Agent",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,5,177,0,1
+os_290158186,opensooq.com,مطلوب موظفة للعمل في قسم المختبرات (ميكروبيولوجي),"Industrial & Retail, Laboratory Technician",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,7,161,0,1
+os_290184652,opensooq.com,مندوب مبيعات للمياه والعصائر,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,4,161,0,1
+os_290208184,opensooq.com,صانعة محتوى رقمي وتسويق إلكتروني,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,5,177,0,1
+os_290248926,opensooq.com,حضانة جنة الاطفال,"Education, Special Education Teacher",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,-1.0,1.0,1,3,218,0,1
+os_290270174,opensooq.com,مطلوب موظف نظافة للعمل في برج فلسطين التجاري,"Cleaning, Housekeeping",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,8,1063,0,1
+os_290271312,opensooq.com,موظف موارد بشرية (الفترة المسائية),"Human Resources, Human Resource Officer",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,5,1085,0,1
+os_290279224,opensooq.com,مطلوب للعمل وجه اعلاني,"Media & Production, Advertising Agent",Hebron,Private Sector,Part Time,Other / Unspecified,0,-1.0,1.0,1,4,157,0,1
+os_290309960,opensooq.com,مطلوب مدربة أو مدرب رياضي للانضمام إلى برج فلسطين(نادي مختلط),"Beauty & Health, Sports Instructor",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,10,1043,0,1
+os_290504298,opensooq.com,مطلوب موظفة تسويق إلكتروني وإدارة حسابات تواصل اجتماعي (تجيد التصوير),"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Part Time,Diploma,2,3.0,3.0,0,10,159,0,1
+os_290516916,opensooq.com,موظفة سكرتارية,"Administrative Support, Accountant",Nablus,Private Sector,Part Time,Bachelor,3,-1.0,1.0,1,2,186,0,1
+os_290537780,opensooq.com,Restaurant Service Crew – موظف خدمة مطاعم,"Hospitality, Customer Care Representative",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,1.0,1.0,0,7,161,1,1
+os_290540078,opensooq.com,مطلوب نجارين معلمين,"Technicians & Craftsmen, Carpenter",Nablus,Private Sector,Full Time,Other / Unspecified,0,0.0,0.0,0,3,1173,0,1
+os_290541244,opensooq.com,مطلوب للعمل مساعد شيف,"Hospitality, Chef - Cook",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,4,975,0,1
+os_290548456,opensooq.com,موظف نظافة - Cleaner,"Hospitality, Housekeeping",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,4,1098,1,1
+os_290551024,opensooq.com,موظفة استقبال,"Industrial & Retail, Receptionist",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,177,0,1
+os_290557956,opensooq.com,فرصة عمل في مجال المبيعات لدى ORO Store – نابلس ( موظفة ),"Sales, Sales Agent",Nablus,Private Sector,Full Time,High School,1,1.0,1.0,0,13,951,1,1
+os_290591108,opensooq.com,محاسب بخبره 3 سنوات,"Accounting & Finance, Accountant",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,161,0,1
+os_290711296,opensooq.com,موظفة للعمل في محل متخصص في بيع المواد والمستهلكات الطبية ومستلزمات العلاج الطبيعي,"Sales, Physiotherapist",Hebron,Private Sector,Full Time,Bachelor,3,-1.0,1.0,1,13,163,0,1
+os_290746180,opensooq.com,فرصه توظيف,"Administrative Support, Sales Agent",Bethlehem,Private Sector,Full Time,Diploma,2,1.0,1.0,0,2,161,0,1
+os_290764080,opensooq.com,Sales-مبيعات,"Sales, Sales Agent",Bethlehem,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,1,177,1,1
+os_290818284,opensooq.com,مطلوب معلم شاورما و برغر,"Hospitality, Shawerma Cook",Nablus,Private Sector,Freelance,Other / Unspecified,0,3.0,3.0,0,5,1019,0,1
+os_290837186,opensooq.com,مطلوب محاسبه للعمل فورا,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,161,0,1
+os_290841224,opensooq.com,مدير فريق تسويق و مبيعات,"Sales, Sales Manager",Hebron,Private Sector,Freelance,Bachelor,3,-1.0,1.0,1,5,177,0,1
+os_290862594,opensooq.com,مندوب مبيعات,"Sales, Sales Agent",Jenin,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,2,161,0,1
+os_290863604,opensooq.com,تسويق رقمي و استهلاك منتجات,"Marketing, Digital Marketing Specialist",Nablus,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,5,178,0,1
+os_290864514,opensooq.com,مطلوب سائق شاحنة لمعرض عوادة سنتر,"Drivers & Delivery, Truck Driver",Nablus,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,6,1161,0,1
+os_290864792,opensooq.com,تعلن شركة الجبارين بلاست عن حاجتها الى مدير/مديرة موارد بشرية للعمل لديها,"Human Resources, Human Resource Officer",Jenin,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,12,1081,0,1
+os_290866892,opensooq.com,وظيفه باريستا منطقه بيرنبالا,"Hospitality, Barista",Jerusalem,Private Sector,Part Time,Other / Unspecified,0,3.0,3.0,0,4,990,0,1
+os_290917654,opensooq.com,مهندس ميكاترونكس,"Engineering, Mechatronics Engineer",Bethlehem,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,2,210,0,1
+os_290922286,opensooq.com,مسؤولة مبيعات وتسويق لديها الخبرة في التصوير والتصميم في مجال الكوزمتكس ومنتجات العناية بالبشرة,"Beauty & Health, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,14,161,0,1
+os_290935710,opensooq.com,شيف دوام ليلي,"Hospitality, Chef - Cook",Ramallah & Al-Bireh,Private Sector,Part Time,High School,1,-1.0,1.0,1,3,998,0,1
+os_290936856,opensooq.com,مطعم في رام الله,"Hospitality, Chef - Cook",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,4,1026,0,1
+os_290939350,opensooq.com,مطلوب موظفة مبيعات للعمل وظيفة شاغرة,"Sales, Sales Agent",Jenin,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,6,177,0,1
+os_290952480,opensooq.com,إعلان توظيف موظفة للعمل بوظيفة مراسلة (ضيافة وترتيب وتنظيف ),"Cleaning, Office Cleaning",Hebron,Private Sector,Full Time,High School,1,3.0,3.0,0,10,1012,0,1
+os_290953784,opensooq.com,موظفة تسويق عقاري,"Marketing, Digital Marketing Specialist",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,3.0,3.0,0,3,159,0,1
+os_290964830,opensooq.com,مسؤولة استقطاب عملاء,"Marketing, Sales Agent",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,0.0,0.0,0,3,177,0,1
+os_291000010,opensooq.com,موظف مبيعات ذو خبره,"Sales, Sales Agent",Jenin,Private Sector,Full Time,Bachelor,3,0.0,0.0,0,4,177,0,1
+os_291014718,opensooq.com,مطلوب موظفات تسويق و مبيعات,"Marketing, Digital Marketing Specialist",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,-1.0,1.0,1,5,177,0,1
+os_291032768,opensooq.com,سائقين توصيل مع سيارة شخصية في كل المدن,"Drivers & Delivery, Delivery",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,8,177,0,1
+os_291038616,opensooq.com,مطلوب محاسب يتقن البرامج المحاسبية للعمل في مدينة جنين,"Accounting & Finance, Accountant",Jenin,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,9,161,0,1
+os_291087060,opensooq.com,موظف تسويق ومبيعات,"Sales, Sales Agent",Nablus,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,3,177,0,1
+os_291088810,opensooq.com,مطلوب موظفين ( فرع طوباس ) التقديم من خلال الرابط المفرق فقط,"Hospitality, Kitchen Worker",Tubas,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,12,1064,0,1
+os_291125078,opensooq.com,معرض بيتنا للمفروشات,"Sales, Social Media Specialist",Nablus,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,3,983,0,1
+os_291125932,opensooq.com,عامل تحميل و تنزيل بضاعة,"Sales, Loading & Unloading Worker",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,5,1106,0,1
+os_291129244,opensooq.com,مطلوب مصمم ومصور للطريفي مول,"Design, Graphic Designer",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,5,975,0,1
+os_291145086,opensooq.com,شاغر وظيفي,"Marketing, Nutritionist",Ramallah & Al-Bireh,Private Sector,Full Time,High School,1,-1.0,1.0,1,2,157,0,1
+os_291151466,opensooq.com,مطلوب مندوب مع سيارته,"Sales, Sales Agent",Hebron,Private Sector,Limited,Other / Unspecified,0,1.0,1.0,0,4,177,0,1
+os_291158332,opensooq.com,مطلوب مساعدة إدارية شركة تشويس للمنتجات الصحية,"Administrative Support, Administrative Assistant",Jericho,Private Sector,Full Time,Bachelor,3,-1.0,1.0,1,7,163,0,1
+os_291180662,opensooq.com,كاشير مع خبرة في محل مواد بناء,"Sales, Cashier",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,7,177,0,1
+os_291181516,opensooq.com,مطلوب عامل نظافة,"Cleaning, Office Cleaning",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,3,1012,0,1
+os_291183572,opensooq.com,مطلوب مندوب مبيعات لشركة الزاهد للأقمشة ( الخليل ),"Sales, Sales Agent",Hebron,Private Sector,Full Time,High School,1,-1.0,1.0,1,9,177,0,1
+os_291184792,opensooq.com,محاسبه مدخلة بيانات,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,3,161,0,1
+os_291186676,opensooq.com,مطلوب صبية للعمل داخل بوتيك,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,5,177,0,1
+os_291188482,opensooq.com,محاسبة فرع,"Drivers & Delivery, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,161,0,1
+os_291196286,opensooq.com,مندوبين مبيعات,"Beauty & Health, Sales Agent",Ramallah & Al-Bireh,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,2,177,0,1
+os_291201946,opensooq.com,مندوب مبيعات لدى شركة الأمجد للأدوات المنزلية خط شمال الضفه الغربية كل يوم مدينة,"Sales, Sales Agent",Nablus,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,14,161,0,1
+os_291204716,opensooq.com,تسويق الكتروني ومبيعات,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,3,177,0,1
+os_291208244,opensooq.com,تطبيق reelup هو تطبيق يجمع صناع المحتوى ويربطهم مع الشركات وهناك جمهور داخل الابلكيشن,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Part Time,Other / Unspecified,0,-1.0,1.0,1,14,161,1,1
+os_291214802,opensooq.com,مطلوب محاسبة,"Accounting & Finance, Accountant",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,186,0,1
+os_291215352,opensooq.com,مطلوب محاسبه,"Accounting & Finance, Accountant",Nablus,Private Sector,Full Time,Bachelor,3,1.0,1.0,0,2,161,0,1
+os_291218198,opensooq.com,موظفة استقبال,"Administrative Support, Receptionist",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,2,177,0,1
+os_291221990,opensooq.com,موظف دعم فني ومبيعات Technical Support & Sales Specialist,"Medicine, Medical Representative",Ramallah & Al-Bireh,Private Sector,Limited,Bachelor,3,3.0,3.0,0,9,159,1,1
+os_291225860,opensooq.com,مطلوب موظفه تسويق وادارة صفحات لدى عقابنه جروب -الخليل,"Marketing, Digital Marketing Specialist",Hebron,Private Sector,Part Time,Diploma,2,1.0,1.0,0,9,159,0,1
+os_291225966,opensooq.com,مطلوب موظفين كلاج عمر رام الله شارع الارسال,"Hospitality, Production Worker",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,8,1128,0,1
+os_291227512,opensooq.com,مطلوب محاسبة,"Accounting & Finance, Accountant",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,2,161,0,1
+os_291227806,opensooq.com,مصممة جرافيك Graphic Designer,"Marketing, Graphic Designer",Hebron,Private Sector,Full Time,Bachelor,3,3.0,3.0,0,4,977,1,1
+os_291231838,opensooq.com,مطلوب موظفة سوشيال ميديا للرد والتواصل مع الزبائن من جنين,"Sales, Sales Agent",Jenin,Private Sector,Part Time,Other / Unspecified,0,-1.0,1.0,1,10,161,0,1
+os_291233786,opensooq.com,اعلان البرنامج التشغيلي الاول - لتدريب و الاستقطاب,"Marketing, Digital Marketing Specialist",Nablus,Private Sector,Internship,Bachelor,3,-1.0,1.0,1,8,159,0,1
+os_291236180,opensooq.com,عمل IP بنظام العمولات,"Customer Service, Telesales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,Diploma,2,-1.0,1.0,1,4,177,1,1
+os_291239928,opensooq.com,مطلوب موظف مخازن,"Human Resources, Storekeeper",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,3,999,0,1
+os_291242966,opensooq.com,مطلوب موظف سفرة للفترة المسائية لفرع باربكيو بيتزا فرع بيرزيت,"Hospitality, Kitchen Worker",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,10,1055,0,1
+os_291245812,opensooq.com,مطلوب موظف/ة فرز شحنات - دوام صباحي - الخليل شركة gobox للتوصيل,"Drivers & Delivery, Packaging Worker",Hebron,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,12,171,1,1
+os_291246448,opensooq.com,اخصائيه بشره بمركز قيد التجهيز,"Marketing, Skin Care",Ramallah & Al-Bireh,Private Sector,Full Time,Diploma,2,1.0,1.0,0,5,161,0,1
+os_291252952,opensooq.com,فرصة للعمل عن بعد في التسويق والمبيعات للخريجين والطلاب,"Sales, Social Media Specialist",Ramallah & Al-Bireh,Private Sector,Freelance,Bachelor,3,-1.0,1.0,1,9,982,0,1
+os_291253738,opensooq.com,موظف امن في اوتيل,"Guards & Security, Security Officer",Ramallah & Al-Bireh,Private Sector,Full Time,Other / Unspecified,0,-1.0,1.0,1,4,680,0,1
+os_291257700,opensooq.com,مطلوب مندوب مبيعات في منطقة عناتا والعيزرية وما حولها,"Sales, Sales Agent",Jerusalem,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,9,161,0,1
+os_291258556,opensooq.com,سائق باص تجاري,"Drivers & Delivery, Truck Driver",Hebron,Private Sector,Full Time,High School,1,3.0,3.0,0,3,1161,0,1
+os_291259672,opensooq.com,فرصة شراكة في التسويق والبيع المباشر عبر الإنترنت,"Sales, Sales Agent",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,-1.0,1.0,1,8,161,0,1
+os_291260166,opensooq.com,مطلوب عامله خياطه,"Technicians & Craftsmen, Tailor",Nablus,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,3,177,0,1
+os_291260518,opensooq.com,مطلوب عاملة نظافة – شركة بيو زمزم للصناعات البلاستيكية,"Cleaning, Office Cleaning",Hebron,Private Sector,Full Time,Other / Unspecified,0,1.0,1.0,0,9,1012,0,1
+os_291260890,opensooq.com,شركة في بيت لحم تبحث عن موظف إنتاج وتوزيع للانضمام إلى فريق العمل,"Industrial & Retail, Production Worker",Bethlehem,Private Sector,Full Time,High School,1,-1.0,1.0,1,13,1128,0,1
+os_291261536,opensooq.com,مطلوب موظف/ه تصوير وسوشال ميديا,"Marketing, Photographer",Jenin,Private Sector,Full Time,Other / Unspecified,0,3.0,3.0,0,5,1041,0,1
+os_291266118,opensooq.com,الخليل حي الجامعة بجانب مطعم ابراهيم باشا,"Marketing, Secretary",Hebron,Private Sector,Full Time,Diploma,2,1.0,1.0,0,7,186,0,1
+os_291270080,opensooq.com,مطلوب عامل كماليات لرامي سوبر كار,"Sales, Auto Electrician",Ramallah & Al-Bireh,Private Sector,Freelance,Other / Unspecified,0,1.0,1.0,0,6,160,0,1
+ps_t_capacity-development-technical-support-382.html,jobs.ps,Capacity development & technical support of producer groups,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,8,1000,1,0
+ps_t_career-counselling-services-to-88-interns-294.html,jobs.ps,Career Counselling Services to 88 Interns,Consultancy & Tenders,Ramallah & Al-Bireh,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,6,1000,1,0
+ps_t_cold-storage-unit-330.html,jobs.ps,Cold Storage Unit,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,3,1000,1,0
+ps_t_develop-human-resource-policies-operational-procedures-for-palestinian-municipalities-475.html,jobs.ps,Develop Human Resource Policies & Operational Procedures for...,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,8,1000,1,0
+ps_t_development-of-revenue-enhancement-plans-476.html,jobs.ps,Development of Revenue Enhancement Plans,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,5,1000,1,0
+ps_t_digital-platform-database-consultancy-421.html,jobs.ps,Digital Platform Database Consultancy,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,4,1000,1,0
+ps_t_eoi-prequalification-of-contractors-2-230.html,jobs.ps,EOI - Prequalification of Contractors,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,5,1000,1,0
+ps_t_final-external-evaluation-for-house-repair-for-vulnerable-families-project-422.html,jobs.ps,Final External Evaluation for House Repair Project,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,7,1000,1,0
+ps_t_key-actors-of-tangible-and-intangible-heritage-inventory-453.html,jobs.ps,Key Actors of Tangible and Intangible Heritage Inventory,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,8,1000,1,0
+ps_t_mass-media-campaign-438.html,jobs.ps,Mass Media Campaign,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,3,1000,1,0
+ps_t_prejudices-against-palestine-survey-454.html,jobs.ps,Prejudices against Palestine survey,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,4,1000,1,0
+ps_t_re-use-of-treated-wastewater-for-agricultural-irrigation-322.html,jobs.ps,Re-Use of Treated Wastewater for Agricultural Irrigation,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,7,1000,1,0
+ps_t_request-for-expression-of-interest-eoi-for-prequalification-of-service-providers-414.html,jobs.ps,UNICEF | EoI for prequalification of service providers,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,8,1000,1,0
+ps_t_request-for-proposal-consultancy-service-for-feasibility-study-and-business-plan-247.html,jobs.ps,Request for Proposal / Consultancy Service for Feasibility S...,Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,9,1000,1,0
+ps_t_request-for-proposal-consultancy-services-263.html,jobs.ps,Request for Proposal / Consultancy Services,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,6,1000,1,0
+ps_t_special-education-intellectual-disability-expert-423.html,jobs.ps,Special Education\ Intellectual Disability Expert,Consultancy & Tenders,Ramallah & Al-Bireh,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,5,1000,1,0
+ps_t_supplying-agricultural-inputs-in-khan-younis-455.html,jobs.ps,Supplying agricultural inputs in Khan Younis,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,6,1000,1,0
+ps_t_technical-consultant-layout-design-technical-assessment-report-boq-for-animal-feed-manufacturing-plant-457.html,jobs.ps,"Technical Consultant/ Layout Design, technical assessment re...",Consultancy & Tenders,West Bank,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,7,1000,1,0
+ps_t_updating-national-registry-inventory-of-cultural-heritage-sites-in-gaza-459.html,jobs.ps,Updating national registry & inventory of cultural heritage...,Consultancy & Tenders,Gaza,NGO / Non-Profit,Consultancy / Contract,Bachelor,3,-1.0,1.0,1,8,1000,1,0
